@@ -14,6 +14,23 @@ function countWords(words){
     return words.length;
 }
 
+// transforms selected text
+function transformSelectedText(transform){
+    const editor=document.getElementById('textarea1');
+    let start=editor.selectionStart;
+    let end=editor.selectionEnd;
+
+    if(start == end) return; // nothing selected
+
+    // extract the selected text
+    let selectedText=editor.value.slice(start,end);
+    let transformedText=transform(selectedText);
+
+    // reflect change in text editor
+    editor.setRangeText(transformedText,start,end,"select");
+    editor.focus();
+}
+
 // transform text into bold
 function transformToBold() {
     document.getElementById("textarea1")
@@ -46,20 +63,22 @@ function alignRight() {
 
 // transform text to Uppercase
 function transformToUpperCase() {
-    document.getElementById("textarea1")
-        .style.textTransform = "uppercase";
+    transformSelectedText((text) => text.toUpperCase());
 }
 
 // transform Text to lowerCase
 function transformToLowerCase() {
-    document.getElementById("textarea1")
-        .style.textTransform = "lowercase";
+    transformSelectedText((text) => text.toLowerCase());
 }
 
 // capitalizes the text
 function transformToCapitalize() {
-    document.getElementById("textarea1")
-        .style.textTransform = "capitalize";
+        transformSelectedText(text => {
+        text=text.replace(/(\p{L})(\p{L}*)/gu, (_, first, rest) =>
+            first.toUpperCase() + rest.toLowerCase() );
+        console.log(text);
+        return text;
+     });
 }
 
 /* clear content from `text area` 

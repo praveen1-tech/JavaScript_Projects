@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
+</head>
+
+<body>
+    <h1> TEXT EDITOR </h1>
+    <textarea id="textarea1" rows="15" placeholder="Type your text here..." oninput="countCharacters(value)"></textarea>
+    <p id="count">0 characters</p>
+    <div class="button-container">
+        <button onclick="transformToBold()" title="Bold Text">
+            Bold
+        </button>
+        <button onclick="transformToItalic()" title="Italic Text">
+            Italic
+        </button>
+        <button onclick="alignLeft()" title="Left Align">
+            <i class="fas fa-align-left"></i>
+        </button>
+        <button onclick="alignCenter()" title="Center Align">
+            <i class="fas fa-align-center"></i>
+        </button>
+        <button onclick="alignRight()" title="Right Align">
+            <i class="fas fa-align-right"></i>
+        </button>
+        <button onclick="transformToUpperCase()" title="Uppercase Text">
+            Upper Case
+        </button>
+        <button onclick="transformToLowerCase()" title="Lowercase Text">
+            Lower Case
+        </button>
+        <button onclick="transformToCapitalize()" title="Capitalize Text">
+            Capitalize
+        </button>
+        <button onclick="clearTextArea()" title="Clear Text">
+            Clear Text
+        </button>
+    </div>
+    <script src="analyze.js">
+    </script>
+</body>
+
+</html>

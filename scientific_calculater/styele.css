@@ -1,3 +1,9 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #f0f0f0;
+    display:block;
+}
 h1 {
     text-align: center;
     color: rgb(185, 29, 61);
@@ -7,17 +13,14 @@ h1 {
 }
 
 #input {
-    /* display: flex; 
-    margin-left: 100px; 
-    */
-    width: 95%;
+    width: 98%;
     height: 50px;
     font-size: 20px;
     border-radius: 5px;
 }
 
 #clear {
-   padding: 10px;
+    padding: 10px;
     font-size: 1.2em;
     font-weight: bold;
     border: none;
@@ -29,7 +32,8 @@ h1 {
 }
 
 .display {
-    width: 600px;  
+    margin-left: 30%;
+    width: 600px;
     height: 400px;
     background: #fff;
     border: 1px solid black;
@@ -74,7 +78,7 @@ h1 {
     .buttons {
         grid-template-columns: repeat(3, 1fr);
     }
-} 
+}
 
 .placeholder:focus {
     outline: none;

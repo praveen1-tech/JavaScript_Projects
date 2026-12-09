@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,14 +8,57 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/10.6.4/math.js"></script>
     <link rel="stylesheet" href="styele.css">
 </head>
+
 <body>
     <h1> Scientific Calculater</h1>
     <div class="display">
-        <input type="text" name="result" id="placeholder", placeholder="enter numbers here....">
-        <button value="Clear" onclick="clearContent()" id="clear">Clear</button>
+        <input type="text" name="result" id="input"  class="placeholder" placeholder="enter numbers here...." >
+        <div class="buttons">
+            <input type="button" value="1" onclick="input.value += '1'">
+            <input type="button" value="2" onclick="input.value += '2'">
+            <input type="button" value="3" onclick="input.value += '3'">
+            <input type="button" value="4" onclick="input.value += '4'">
+            <input type="button" value="5" onclick="input.value += '5'">
+            <button onclick="clearContent()" id="clear" >Clear</button>
+            <input type="button" value="6" onclick="input.value += '6'">
+            <input type="button" value="7" onclick="input.value += '7'">
+            <input type="button" value="8" onclick="input.value += '8'">
+            <input type="button" value="9" onclick="input.value += '9'">
+            <input type="button" value="0" onclick="input.value += '0'">
+            
+            <input type="button" value="⌫" onclick="backSpace()">
+            <input type="button" value="*" onclick="input.value += '*'">
+            <input type="button" value="+" onclick="input.value += '+'">
+            <input type="button" value="-" onclick="input.value += '-'">
+            <input type="button" value="/" onclick="input.value += '/'">
+            <input type="button" value="!" onclick="input.value += '!'">
+            <input type="button" value="." onclick="addDecimal()">
+            <input type="button" value="," onclick="input.value += ','">
+
+            <input type="button" value="%" onclick="input.value += '%'">
+            <input type="button" value=cos(\" onclick="input.value += 'cos('">
+            <input type="button" value="sin(" onclick="input.value += 'sin('">
+            <input type="button" value="tan(" onclick="input.value += 'tan('">
+
+            <input type="button" value="e" onclick="input.value += 'e'">
+            <input type="button" value="pi" onclick="input.value += 'pi'">
+            <input type="button" value="^" onclick="input.value += '^('">
+            <input type="button" value="(" onclick="input.value += '('">
+            <input type="button" value=")" onclick="input.value += ')'">
+            <input type="button" value="log(" onclick="input.value += 'log('">
+
+            <input type="button" value="sqrt(" onclick="input.value += 'sqrt('">
+            <input type="button" value="log2(" onclick="input.value += 'log2('">
+            <input type="button" value="log10(" onclick="input.value += 'log1('">
+            <input type="button" value="l2e" onclick="input.value += Math.LOG2E">
+            <input type="button" value="l10e" onclick="input.value += Math.LOG10E">
+            <input type="button" value="exp(" onclick="input.value += 'exp('">
+
+            <input type="button" value="=" onclick="calculate()">
+        </div>
     </div>
-    <script>
-        
+    <script src="script.js">
     </script>
 </body>
+
 </html>

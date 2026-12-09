@@ -6,27 +6,78 @@ h1 {
         "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
 }
 
-#placeholder {
-    display: flex;
-    /* margin-left: 100px; */
-    width: 350px;
+#input {
+    /* display: flex; 
+    margin-left: 100px; 
+    */
+    width: 95%;
     height: 50px;
     font-size: 20px;
     border-radius: 5px;
 }
 
 #clear {
-    width: 80px;
-    height: 50px;
-    border: 2px solid black;
-    background-color: chartreuse;
-    padding: 5px 5px 5px 5px;
-    margin-left: 5px;
+   padding: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
     border-radius: 5px;
-    font-size: 25px;
+    background-color: chartreuse;
+    color: rgb(32, 4, 4);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
 }
 
 .display {
+    width: 600px;  
+    height: 400px;
+    background: #fff;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 3px;
+    box-sizing: border-box;
+    font-weight: bold;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 5px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.buttons input[type="button"] {
+    padding: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: chartreuse;
+    color: rgb(32, 4, 4);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+@media (max-width: 500px) {
+    .buttons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 350px) {
+    .buttons {
+        grid-template-columns: repeat(3, 1fr);
+    }
+} 
+
+.placeholder:focus {
+    outline: none;
+    border-color: black;
+    box-shadow: none;
 }

@@ -138,15 +138,14 @@ const quizQuestions = [
 ];
 
 let currentQuestion=0; // current question value
-let timeLeft=60; // timer value
+let timeLeft=30; // timer value
 let score=0; // current score
 let timeInterval;
 let questionElement=document.querySelector('.question');
 let optionsElement=document.querySelector('.options');
-let resultElement=document.getElementById('#result');
+let resultElement=document.getElementById('result');
 let timerElement=document.getElementById('time')
 let restart=document.querySelector('.restart-btn');
-restart.addEventListener('click',restartQuiz);
 
 let next=document.querySelector('.next');
 next.addEventListener('click', nextQuestion);
@@ -154,12 +153,12 @@ next.addEventListener('click', nextQuestion);
 
 // document.body.addEventListener('load', loadQuestion())
 function loadQuestion(){
-    if(currentQuestion>=quizQuestions.length){
+    if(currentQuestion  >= quizQuestions.length){
         endQuiz();
         return;
     }
     clearInterval(timeInterval);
-    timeLeft=60; // reset for every question
+    timeLeft=30; // reset for every question
     timerElement.textContent=timeLeft;
     startTimer();
     let question=quizQuestions[currentQuestion]
@@ -204,13 +203,14 @@ function endQuiz(){
     questionElement.style.display ='none';
     optionsElement.style.display='none';
     timerElement.style.display='none';
-    resultElement.innerText=`Total Score :${score}/${quizQuestions.length}`
+    resultElement.style.display='block';
+    resultElement.textContent = `Total Score :${score}/${quizQuestions.length}`
     restart.style.display='block';
 }
 
 function restartQuiz(){
     currentQuestion=0;
-    timeLeft=60;
+    timeLeft=30;
     score=0;
     questionElement.style.display='block'
     optionsElement.style.display='flex'
@@ -219,4 +219,5 @@ function restartQuiz(){
     loadQuestion();
 }
 
+restart.addEventListener('click', restartQuiz);
 loadQuestion();

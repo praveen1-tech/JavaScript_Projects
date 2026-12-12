@@ -24,6 +24,7 @@ h1{
     padding: 20px;
     text-align: center;
     box-sizing: border-box;
+    justify-content: center;
 }
 
 .question {
@@ -58,14 +59,15 @@ h1{
     color: #ff5722;
 }
 
-.result {
+#result {
     font-size: 1.5em;
     color: #4caf50;
     display: none;
 }
 
 .restart-btn {
-    background-color: #007bff;
+    background-color: #51a941;
+    width: 80%;
     color: #fff;
     border: none;
     padding: 10px 20px;

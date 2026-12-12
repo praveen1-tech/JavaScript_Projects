@@ -165,12 +165,11 @@ function loadQuestion(){
     questionElement.innerText=question.question;
     optionsElement.innerHTML=''; // clear previous options
 
-    question.options.forEach((option) => {
-        const button=document.createElement('button');
-        button.classList.add('option')
-        button.textContent=option;
-        button.onclick = () => checkAnswer(option);
-        optionsElement.appendChild(button);
+    question.options.forEach((option,index) => {
+        const label=document.createElement('label');
+        label.innerHTML =  `<input type="radio" name="curroption" value="${index}" >
+                            ${option}`;
+        optionsElement.appendChild(label);
     });
 }
 
@@ -181,6 +180,13 @@ function checkAnswer(selected){
 }
 
 function nextQuestion(){
+    const selectedOption=document.querySelector('input[name="curroption"]:checked');
+    if(selectedOption){
+        const selectedIndex=Number(selectedOption.value);
+        const selectedAnswer=quizQuestions[currentQuestion].options[selectedIndex];
+        checkAnswer(selectedAnswer);
+    }
+    
     currentQuestion++;
     loadQuestion();
 }

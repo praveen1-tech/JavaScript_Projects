@@ -53,7 +53,7 @@ h1 {
     gap: 5px;
     overflow: hidden;
     width: 100%;
-    margin-top: 10px;
+    /* margin-top: 10px; */
 }
 
 .buttons input[type="button"] {
@@ -80,8 +80,8 @@ h1 {
     }
 }
 
-.placeholder:focus {
-    outline: none;
-    border-color: black;
+/* .placeholder:focus {
+    outline:auto;
+    border-color: rgb(218, 143, 5);
     box-shadow: none;
-}
+} */

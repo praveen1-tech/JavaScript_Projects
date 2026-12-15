@@ -1,0 +1,23 @@
+{
+  "name": "login_auth",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "script":"nodemon run server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.4.0",
+    "cookie-parser": "^1.4.7",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.13.5",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  }
+}

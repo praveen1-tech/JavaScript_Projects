@@ -6,6 +6,7 @@ const bodyParser=require('body-parser')
 const ejs=require('ejs')
 const expressSession=require('express-session')
 const connectoDB=require('./db.js')
+const User=require('./model.js')
 
 // creates an express application
 const app=express()
